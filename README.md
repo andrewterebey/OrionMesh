@@ -20,6 +20,9 @@ A fully interactive mesh-network simulator with graph visualization, survivable 
 
 ## Getting Started
 
+APP HOSTED ON:
+
+
 ### Prerequisites
 
 - Node.js 18+ installed
@@ -131,7 +134,3 @@ This project is optimized for Vercel deployment:
 - `POST /api/reset` - Reset to default topology
 - `POST /api/plan/preview` - Preview planned modifications
 - `POST /api/plan/commit` - Commit planned modifications
-
-## License
-
-MIT
