@@ -20,7 +20,7 @@ A fully interactive mesh-network simulator with graph visualization, survivable 
 
 ## Getting Started
 
-APP HOSTED ON:
+APP HOSTED ON: https://orion-mesh-75r5kt9cw-andrewterebeys-projects.vercel.app/
 
 
 ### Prerequisites
